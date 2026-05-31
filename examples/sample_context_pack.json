@@ -1,0 +1,32 @@
+{
+  "symbol": "NEARUSDT",
+  "content_type": "altcoin_trade_post",
+  "ranking": {
+    "ranking_side": "gainer",
+    "ranking_rank": 4,
+    "price_change_24h_pct": {
+      "source_name": "Binance Spot Ticker",
+      "source_url": "https://data-api.binance.vision/api/v3/ticker/24hr",
+      "source_type": "official_api",
+      "confidence": "high",
+      "raw_value": "15.51",
+      "normalized_value": 15.51,
+      "fetched_at": "2026-01-01T00:00:00+00:00"
+    }
+  },
+  "project_identity": {
+    "sector_narrative": {
+      "source_name": "Maintainer Example Data",
+      "source_url": "local://example",
+      "source_type": "manual_user_input",
+      "confidence": "medium",
+      "raw_value": "L1 / AI ecosystem",
+      "normalized_value": "L1 / AI ecosystem",
+      "fetched_at": "2026-01-01T00:00:00+00:00"
+    }
+  },
+  "writer_policy": {
+    "missing_data_behavior": "skip silently",
+    "risk_disclaimer": "仅代表个人观点，不构成投资建议。"
+  }
+}
